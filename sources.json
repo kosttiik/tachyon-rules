@@ -1,7 +1,7 @@
 {
   "source": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-  "source_create_date": "2026-12-17-07-57-05",
-  "source_sync_token": "1797494225",
+  "source_create_date": "2026-12-18-05-17-05",
+  "source_sync_token": "1797571025",
   "services": [
     "EC2",
     "GLOBALACCELERATOR"
