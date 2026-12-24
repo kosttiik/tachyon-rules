@@ -1,14 +1,14 @@
 {
   "source": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-  "source_create_date": "2026-12-23-08-37-05",
-  "source_sync_token": "1798015025",
+  "source_create_date": "2026-12-24-07-57-05",
+  "source_sync_token": "1798099025",
   "services": [
     "EC2",
     "GLOBALACCELERATOR"
   ],
   "regions": "all",
   "address_family": "IPv4",
-  "collapsed_prefix_count": 770,
+  "collapsed_prefix_count": 772,
   "network": "udp",
   "destination_ports": "1024-65535",
   "format_version": 3,
